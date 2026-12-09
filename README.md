@@ -1,6 +1,6 @@
 # 💫 About Me:
 👋 Hi, I’m ShashankKumar<br>👀 I’m Interested in QA and Software Testing with a focus on quality and usability<br>🌱 Entry-Level QA Engineer | Manual + Automation Testing | API + Postman | Selenium | SQL | Core Java<br>
-📃 Check out my resume here - [My Resume](https://drive.google.com/file/d/1-f2q26b-nD1GLxRMaxmoXM16ng4nmTb5/view?usp=drivesdk)<br>💞️ I’m looking to collaborate on Top MNC'S<br>📫 Reach out to me at  shashanknote7s@gmail.com<br>
+📃 Check out my resume here - [My Resume](https://drive.google.com/file/d/1QcLg2H_R6Uud0LqIv9nlRE3ywFhmeTxi/view?usp=sharing)<br>💞️ I’m looking to collaborate on Top MNC'S<br>📫 Reach out to me at  shashanknote7s@gmail.com<br>
 
 
 ## 🌐 Socials:
